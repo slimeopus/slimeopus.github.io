@@ -1,0 +1,14 @@
+# AI / editor files
+.gigacode/
+.agents/
+GIGACODE.md
+
+# Dependencies / build
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
